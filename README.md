@@ -1,4 +1,5 @@
 # Pleb Signer
+> **This project is no longer maintained.** Development stopped in February 2026. For a maintained Linux Nostr signer, use [Regent](https://gitea.kosmos.org/raucao/regent). Existing releases remain available on the [Releases](https://github.com/PlebOne/Pleb_Signer/releases) page.
 
 A NIP-55 compatible Nostr signer for Linux, similar to Amber for Android.
 
